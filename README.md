@@ -5,10 +5,10 @@
 
 ---
 
-## 🚀 O que você encontra aqui
-- 📘 Repositórios acadêmicos com atividades e projetos das disciplinas da UFMG  
-- 🛠️ Projetos pessoais de programação e experimentos  
-- 🌱 Registro da minha evolução como desenvolvedor  
+## O que você encontra aqui
+- Repositórios acadêmicos com atividades e projetos das disciplinas da UFMG  
+- Projetos pessoais de programação e experimentos  
+- Registro da minha evolução como desenvolvedor  
 
 ---
 ## 📌 Destaques
